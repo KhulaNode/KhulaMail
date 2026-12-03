@@ -1,13 +1,13 @@
-# Deploy KhulaMail with Dokploy
+# Deploy Don Transportation Mail with Dokploy
 
-This is the working KhulaNode-branded MailFlow setup, including the Foundermail
-preset and the saved light-background GTD styling. The mail application is built
+This edition uses the Don logo, gold and black palette, and Don customer-facing copy.
+The mail application is built
 from this repository, not pulled from an unmodified upstream MailFlow image.
 
 ## Configure
 
 1. Create a **Docker Compose** service in Dokploy (not an Application or Docker
-   Stack service). Connect `KhulaNode/KhulaMail`, branch `main`.
+   Stack service). Connect `KhulaNode/KhulaMail`, branch `don-transport`.
 2. Select `docker-compose.dokploy.yml` as the Compose file. Build context is the
    repository root. Do not layer the local `docker-compose.override.yml` onto it.
 3. In Environment, use `.env.dokploy.example` as the template. Set `APP_URL` to
@@ -34,13 +34,11 @@ nginx or the backend directly while trusting that many forwarded hops.
 
 ## First login and mailbox
 
-Register a **new local KhulaMail login**. The first user becomes admin and open
+Register a **new local Don Transportation Mail login**. The first user becomes admin and open
 registration closes automatically. The default theme is GTD with light surfaces;
-the other themes remain available. Foundermail is preselected in Settings →
-Accounts → Add Account:
+the other themes remain available. Mail server settings are blank by default in Settings →
+Accounts → Add Account. Enter your provider's actual IMAP and SMTP details, or select a preset:
 
-- IMAP: `imap.foundermail.mx:993`, TLS, certificate verification enabled.
-- SMTP: `smtp.foundermail.mx:587`, STARTTLS required.
 - Enter mailbox credentials in the UI; separate SMTP credentials are supported.
 
 No local users, passwords, mailbox data, sessions, or generated `.env` secrets

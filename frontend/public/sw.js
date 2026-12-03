@@ -25,10 +25,10 @@ self.addEventListener('push', (event) => {
   }
 
   const {
-    title       = 'LSTA Mail',
+    title       = 'Don Transportation Mail',
     body        = 'New message',
-    icon        = '/lsta-icon-512.svg',
-    badge       = '/lsta-icon-512.svg',
+    icon        = '/don-icon.png',
+    badge       = '/don-icon.png',
     url         = '/',
     unreadCount,          // intentionally no default — undefined means "don't touch badge"
   } = data;

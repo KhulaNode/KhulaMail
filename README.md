@@ -1,10 +1,10 @@
-# LSTA Mail
+# Don Transportation Mail
 
-Limpopo Scholar Transport Alliance's webmail edition of KhulaMail, based on
-[MailFlow](https://github.com/maathimself/mailflow). It uses the supplied LSTA
-emblem, a copper and warm-neutral palette, and client-facing mail identity.
+The Don Transportation Services webmail edition of KhulaMail, based on
+[MailFlow](https://github.com/maathimself/mailflow). It uses the Don emblem,
+a gold and black palette, and Don-branded customer-facing mail identity.
 
-- [LSTA branding and mail setup](docs/LSTA.md).
+- [Don branding and mail setup](docs/DON.md).
 
 - [Deploy with Dokploy](DOKPLOY.md) using `docker-compose.dokploy.yml`.
 - [Local installation notes](LOCAL-SETUP.md).

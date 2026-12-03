@@ -273,9 +273,9 @@ export default function LoginPage() {
           <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'center', gap: 16, marginBottom: 12 }}>
             <LogoMark size={72} />
             <div style={{ color: 'var(--text-primary)', textAlign: 'left' }}>
-              <div style={{ fontSize: 25, fontWeight: 800, lineHeight: 1.05 }}>LSTA Mail</div>
+              <div style={{ fontSize: 25, fontWeight: 800, lineHeight: 1.05 }}>Don Transportation Mail</div>
               <div style={{ fontSize: 11, fontWeight: 700, letterSpacing: '0.09em', textTransform: 'uppercase', marginTop: 6 }}>
-                Limpopo Scholar Transport Alliance
+                The Don Transportation Services (Pty) Ltd
               </div>
             </div>
           </div>

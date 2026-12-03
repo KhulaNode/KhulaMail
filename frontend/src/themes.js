@@ -2,22 +2,22 @@ export const THEMES = {
   system: {
     label: 'System',
     description: 'Match OS light/dark setting',
-    preview: ['#17130f', '#f8f4ed', '#d6a06a', '#86521f'],
+    preview: ['#101114', '#faf9f6', '#ffbd36', '#a66b00'],
     vars: {
-      '--bg-primary': '#17130f',
-      '--bg-secondary': '#211b15',
-      '--bg-tertiary': '#2c231b',
-      '--bg-elevated': '#36291e',
-      '--bg-hover': '#423123',
-      '--border': '#624b37',
-      '--border-subtle': '#4a3829',
-      '--text-primary': '#fcf8f2',
-      '--text-secondary': '#e3d3c1',
-      '--text-tertiary': '#c4ae96',
-      '--accent': '#d6a06a',
-      '--accent-text': '#17130f',
-      '--accent-dim': '#55412d',
-      '--accent-glow': 'rgba(214,160,106,0.15)',
+      '--bg-primary': '#101114',
+      '--bg-secondary': '#17191c',
+      '--bg-tertiary': '#202226',
+      '--bg-elevated': '#292b30',
+      '--bg-hover': '#33363b',
+      '--border': '#5b4b2d',
+      '--border-subtle': '#403925',
+      '--text-primary': '#fffaf0',
+      '--text-secondary': '#e4dcc9',
+      '--text-tertiary': '#bdb29b',
+      '--accent': '#ffbd36',
+      '--accent-text': '#101114',
+      '--accent-dim': '#5c491f',
+      '--accent-glow': 'rgba(255,189,54,0.15)',
       '--green': '#4ade80',
       '--red': '#f87171',
       '--amber': '#fbbf24',
@@ -26,23 +26,23 @@ export const THEMES = {
 
   dark: {
     label: 'Dark',
-    description: 'LSTA Mail dark theme',
-    preview: ['#17130f', '#211b15', '#d6a06a', '#e8e8ed'],
+    description: 'Don Transportation Mail dark theme',
+    preview: ['#101114', '#17191c', '#ffbd36', '#e8e8ed'],
     vars: {
-      '--bg-primary': '#17130f',
-      '--bg-secondary': '#211b15',
-      '--bg-tertiary': '#2c231b',
-      '--bg-elevated': '#36291e',
-      '--bg-hover': '#423123',
-      '--border': '#624b37',
-      '--border-subtle': '#4a3829',
-      '--text-primary': '#fcf8f2',
-      '--text-secondary': '#e3d3c1',
-      '--text-tertiary': '#c4ae96',
-      '--accent': '#d6a06a',
-      '--accent-text': '#17130f',
-      '--accent-dim': '#55412d',
-      '--accent-glow': 'rgba(214,160,106,0.15)',
+      '--bg-primary': '#101114',
+      '--bg-secondary': '#17191c',
+      '--bg-tertiary': '#202226',
+      '--bg-elevated': '#292b30',
+      '--bg-hover': '#33363b',
+      '--border': '#5b4b2d',
+      '--border-subtle': '#403925',
+      '--text-primary': '#fffaf0',
+      '--text-secondary': '#e4dcc9',
+      '--text-tertiary': '#bdb29b',
+      '--accent': '#ffbd36',
+      '--accent-text': '#101114',
+      '--accent-dim': '#5c491f',
+      '--accent-glow': 'rgba(255,189,54,0.15)',
       '--green': '#4ade80',
       '--red': '#f87171',
       '--amber': '#fbbf24',
@@ -52,22 +52,22 @@ export const THEMES = {
   light: {
     label: 'Light',
     description: 'Clean light theme',
-    preview: ['#f8f4ed', '#ffffff', '#86521f', '#17130f'],
+    preview: ['#faf9f6', '#ffffff', '#a66b00', '#101114'],
     vars: {
-      '--bg-primary': '#f8f4ed',
+      '--bg-primary': '#faf9f6',
       '--bg-secondary': '#ffffff',
       '--bg-tertiary': '#f4ede3',
       '--bg-elevated': '#ffffff',
       '--bg-hover': '#eee3d5',
       '--border': '#dfd0be',
       '--border-subtle': '#eae0d4',
-      '--text-primary': '#17130f',
-      '--text-secondary': '#5e5143',
-      '--text-tertiary': '#776758',
-      '--accent': '#86521f',
+      '--text-primary': '#101114',
+      '--text-secondary': '#57534a',
+      '--text-tertiary': '#716d64',
+      '--accent': '#a66b00',
       '--accent-text': '#ffffff',
-      '--accent-dim': '#f2e7d8',
-      '--accent-glow': 'rgba(134,82,31,0.12)',
+      '--accent-dim': '#fff0c9',
+      '--accent-glow': 'rgba(166,107,0,0.12)',
       '--green': '#16a34a',
       '--red': '#dc2626',
       '--amber': '#d97706',
@@ -76,23 +76,23 @@ export const THEMES = {
 
   gtd: {
     label: 'GTD',
-    description: 'Getting Things Done — LSTA Mail light surfaces',
-    preview: ['#ffffff', '#f8f3ec', '#86521f', '#17130f'],
+    description: 'Getting Things Done — Don Transportation Mail light surfaces',
+    preview: ['#ffffff', '#faf9f6', '#a66b00', '#101114'],
     vars: {
       '--bg-primary': '#ffffff',
-      '--bg-secondary': '#f8f3ec',
-      '--bg-tertiary': '#f1e8dd',
+      '--bg-secondary': '#faf9f6',
+      '--bg-tertiary': '#f2eee5',
       '--bg-elevated': '#ffffff',
-      '--bg-hover': '#ebddcd',
-      '--border': '#dccab4',
-      '--border-subtle': '#eadfcf',
-      '--text-primary': '#17130f',
-      '--text-secondary': '#5e5143',
-      '--text-tertiary': '#786b5d',
-      '--accent': '#86521f',
+      '--bg-hover': '#efe8da',
+      '--border': '#ded5c2',
+      '--border-subtle': '#e8e0d3',
+      '--text-primary': '#101114',
+      '--text-secondary': '#57534a',
+      '--text-tertiary': '#716d64',
+      '--accent': '#a66b00',
       '--accent-text': '#ffffff',
-      '--accent-dim': '#f2e7d8',
-      '--accent-glow': 'rgba(134,82,31,0.15)',
+      '--accent-dim': '#fff0c9',
+      '--accent-glow': 'rgba(166,107,0,0.15)',
       '--green': '#2FBD85',
       '--red': '#E56A6A',
       '--amber': '#D9B430',
@@ -679,7 +679,7 @@ export function resolveEffectiveTheme(themeName) {
 }
 
 // The theme to use before any stored/server preference is known — i.e. on the
-// login screen and the very first visit. LSTA Mail defaults to its light-styled GTD.
+// login screen and the very first visit. Don Transportation Mail defaults to its light-styled GTD.
 export function getInitialTheme() {
   return 'gtd';
 }
@@ -778,7 +778,7 @@ let _badgeCount  = 0;
 let _renderSeq   = 0;
 let _appliedSeq  = 0;
 
-// Cached rasterization of the base favicon (LSTA mark, no badge).
+// Cached rasterization of the base favicon (Don mark, no badge).
 // Once populated, badge updates are drawn synchronously with Canvas 2D —
 // no SVG → Image → onload round-trip needed.
 let _baseCanvas = null;
@@ -842,7 +842,7 @@ function _rasterise(count, onCanvas) {
     _drawBadge(ctx, count);
     onCanvas(canvas);
   };
-  img.src = '/lsta-icon-192.svg';
+  img.src = '/don-icon.png';
 }
 
 function _warmBase(accent) {
@@ -855,7 +855,7 @@ function _warmBase(accent) {
 }
 
 function _applyFavicon(accent) {
-  // Rasterise the static LSTA icon to a canvas and export as PNG. PNG data URIs go through
+  // Rasterise the static Don icon to a canvas and export as PNG. PNG data URIs go through
   // the browser's image pipeline rather than the document pipeline, which avoids
   // the Chromium quirk where SVG favicons are silently reverted to the cached
   // on-disk file after tab focus changes.

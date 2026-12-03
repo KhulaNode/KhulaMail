@@ -1,22 +1,22 @@
-/* LSTA Mail default light theme over MailFlow's GTD tokens. */
+/* Don Transportation Mail default light theme over MailFlow's GTD tokens. */
 :root[data-mailflow-theme="gtd"] {
   color-scheme: light;
 
   --bg-primary: #ffffff;
-  --bg-secondary: #f8f3ec;
-  --bg-tertiary: #f1e8dd;
+  --bg-secondary: #faf9f6;
+  --bg-tertiary: #f2eee5;
   --bg-elevated: #ffffff;
-  --bg-hover: #ebddcd;
+  --bg-hover: #efe8da;
 
-  --border: #dccab4;
-  --border-subtle: #eadfcf;
+  --border: #ded5c2;
+  --border-subtle: #e8e0d3;
 
-  --text-primary: #17130f;
-  --text-secondary: #5e5143;
-  --text-tertiary: #786b5d;
+  --text-primary: #101114;
+  --text-secondary: #57534a;
+  --text-tertiary: #716d64;
 
-  --accent: #86521f;
-  --accent-hover: #6c4119;
-  --accent-dim: #f2e7d8;
+  --accent: #a66b00;
+  --accent-hover: #805200;
+  --accent-dim: #fff0c9;
   --accent-text: #ffffff;
 }

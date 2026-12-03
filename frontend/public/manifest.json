@@ -1,11 +1,11 @@
 {
-  "name": "LSTA Mail",
-  "short_name": "LSTA Mail",
-  "description": "Limpopo Scholar Transport Alliance webmail",
+  "name": "Don Transportation Mail",
+  "short_name": "Don Transportation Mail",
+  "description": "The Don Transportation Services (Pty) Ltd webmail",
   "start_url": "/",
   "display": "standalone",
-  "background_color": "#17130f",
-  "theme_color": "#17130f",
+  "background_color": "#101114",
+  "theme_color": "#101114",
   "orientation": "portrait-primary",
   "protocol_handlers": [
     {
@@ -15,15 +15,9 @@
   ],
   "icons": [
     {
-      "src": "/lsta-icon-192.svg",
-      "sizes": "192x192",
-      "type": "image/svg+xml",
-      "purpose": "any"
-    },
-    {
-      "src": "/lsta-icon-512.svg",
-      "sizes": "512x512",
-      "type": "image/svg+xml",
+      "src": "/don-icon.png",
+      "sizes": "1024x1024",
+      "type": "image/png",
       "purpose": "any"
     }
   ]

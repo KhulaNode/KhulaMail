@@ -92,8 +92,9 @@ function AccountForm({ initial, onSave, onCancel }) {
 
   const isEdit = !!initial?.id;
   const [form, setForm] = useState(initial || {
-    name: '', email_address: '', color: '#6366f1', protocol: 'imap',
-    ...FOUNDERMAIL_PRESET,
+    name: '', email_address: '', color: '#ffbd36', protocol: 'imap',
+    imap_host: '', imap_port: 993, imap_skip_tls_verify: false,
+    smtp_host: '', smtp_port: 587, smtp_tls: 'STARTTLS',
     smtp_auth_user: '', smtp_auth_pass: '',
     auth_user: '', auth_pass: '', categorization_enabled: false, antispam_enabled: false,
     trusted_authserv_id: '',
@@ -106,7 +107,7 @@ function AccountForm({ initial, onSave, onCancel }) {
   const [detectedAuthservIds, setDetectedAuthservIds] = useState(null);
   const [showPass, setShowPass] = useState(false);
   const [showSmtpPass, setShowSmtpPass] = useState(false);
-  const [selectedPreset, setSelectedPreset] = useState(isEdit ? null : 'foundermail');
+  const [selectedPreset, setSelectedPreset] = useState(isEdit ? null : 'custom');
   const [mailPolicy, setMailPolicy] = useState({ allowPrivateHosts: false, allowInsecureTls: false, allowNonstandardPorts: false });
 
   useEffect(() => {
@@ -139,6 +140,7 @@ function AccountForm({ initial, onSave, onCancel }) {
   const handlePreset = (key) => {
     const p = PRESETS[key];
     if (p.imap_host) setForm(f => ({ ...f, ...p, label: undefined }));
+    else setForm(f => ({ ...f, imap_host: '', smtp_host: '' }));
     setSelectedPreset(key);
   };
 
@@ -4787,7 +4789,7 @@ function SystemEmailSection() {
   const { t } = useTranslation();
   const [config, setConfig] = useState(null);
   const [loading, setLoading] = useState(true);
-  const [form, setForm] = useState({ host: '', port: '587', tls: 'STARTTLS', user: '', pass: '', fromName: 'LSTA Mail', fromEmail: '' });
+  const [form, setForm] = useState({ host: '', port: '587', tls: 'STARTTLS', user: '', pass: '', fromName: 'Don Transportation Mail', fromEmail: '' });
   const [saving, setSaving] = useState(false);
   const [testing, setTesting] = useState(false);
   const [msg, setMsg] = useState(null);
@@ -4797,7 +4799,7 @@ function SystemEmailSection() {
       .then(({ config: cfg }) => {
         if (cfg) {
           setConfig(cfg);
-          setForm({ host: cfg.host || '', port: String(cfg.port || 587), tls: cfg.tls || 'STARTTLS', user: cfg.user || '', pass: cfg.pass || '', fromName: cfg.fromName || 'LSTA Mail', fromEmail: cfg.fromEmail || '' });
+          setForm({ host: cfg.host || '', port: String(cfg.port || 587), tls: cfg.tls || 'STARTTLS', user: cfg.user || '', pass: cfg.pass || '', fromName: cfg.fromName || 'Don Transportation Mail', fromEmail: cfg.fromEmail || '' });
         }
       })
       .catch(console.error)
@@ -4829,7 +4831,7 @@ function SystemEmailSection() {
   const handleRemove = async () => {
     await api.admin.deleteSystemEmail();
     setConfig(null);
-    setForm({ host: '', port: '587', tls: 'STARTTLS', user: '', pass: '', fromName: 'LSTA Mail', fromEmail: '' });
+    setForm({ host: '', port: '587', tls: 'STARTTLS', user: '', pass: '', fromName: 'Don Transportation Mail', fromEmail: '' });
     setMsg({ type: 'ok', text: t('admin.systemEmail.removed') });
   };
 
@@ -4896,7 +4898,7 @@ function SystemEmailSection() {
         {field(t('admin.systemEmail.password'), 'pass', 'password', config ? t('admin.systemEmail.passPlaceholder') : '')}
 
         <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '0 12px' }}>
-          <div>{field(t('admin.systemEmail.fromName'), 'fromName', 'text', 'LSTA Mail')}</div>
+          <div>{field(t('admin.systemEmail.fromName'), 'fromName', 'text', 'Don Transportation Mail')}</div>
           <div>{field(t('admin.systemEmail.fromEmail'), 'fromEmail', 'text', t('admin.systemEmail.fromEmailPh'))}</div>
         </div>
 
@@ -6008,7 +6010,7 @@ function AboutTab() {
   ];
   const generalRows = [
     [t('admin.about.website'),    window.location.origin],
-    [t('admin.about.sourceCode'), 'https://github.com/KhulaNode/KhulaMail/tree/lsta'],
+    [t('admin.about.sourceCode'), 'https://github.com/KhulaNode/KhulaMail/tree/don-transport'],
   ];
 
   const rowStyle = (last) => ({
@@ -6020,7 +6022,7 @@ function AboutTab() {
   return (
     <div style={{ maxWidth: 420 }}>
       <div style={{ fontSize: 20, fontWeight: 700, color: 'var(--text-primary)', marginBottom: 4 }}>
-        LSTA Mail
+        Don Transportation Mail
       </div>
       <div style={{ fontSize: 13, color: 'var(--text-secondary)', marginBottom: 24 }}>
         {t('admin.about.subtitle')}
