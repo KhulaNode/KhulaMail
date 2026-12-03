@@ -4505,8 +4505,8 @@ export class ImapManager {
               body: alertCount === 1
                 ? (latest.subject || '(no subject)')
                 : `${alertCount} new messages`,
-              icon: '/don-icon.png',
-              badge: '/don-icon.png',
+              icon: '/don-icon-white.png',
+              badge: '/don-icon-white.png',
               // Deep-link the notification to the latest message (the notification's
               // tag collapses arrivals into one card representing `latest`). Guarded:
               // fall back to the inbox if the id is somehow absent.

@@ -842,7 +842,7 @@ function _rasterise(count, onCanvas) {
     _drawBadge(ctx, count);
     onCanvas(canvas);
   };
-  img.src = '/don-icon.png';
+  img.src = '/don-icon-white.png';
 }
 
 function _warmBase(accent) {

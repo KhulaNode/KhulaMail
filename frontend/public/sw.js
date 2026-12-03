@@ -27,8 +27,8 @@ self.addEventListener('push', (event) => {
   const {
     title       = 'Don Transportation Mail',
     body        = 'New message',
-    icon        = '/don-icon.png',
-    badge       = '/don-icon.png',
+    icon        = '/don-icon-white.png',
+    badge       = '/don-icon-white.png',
     url         = '/',
     unreadCount,          // intentionally no default — undefined means "don't touch badge"
   } = data;

@@ -15,8 +15,8 @@
   ],
   "icons": [
     {
-      "src": "/don-icon.png",
-      "sizes": "1024x1024",
+      "src": "/don-icon-white.png",
+      "sizes": "1254x1254",
       "type": "image/png",
       "purpose": "any"
     }

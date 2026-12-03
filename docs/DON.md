@@ -1,6 +1,6 @@
 # Don Transportation Mail web edition
 
-The `don-transport` branch is the Don Transportation Services web edition of KhulaMail. It uses the existing Don logo from the transportation website and a compact gold emblem for sidebar, favicon, notifications, and home-screen icons. Its palette follows the website's black, gold, and warm white direction. The default light GTD theme remains the initial screen; dark and light presets carry matching Don colors.
+The `don-transport` branch is the Don Transportation Services web edition of KhulaMail. It uses the existing Don logo from the transportation website and a compact gold emblem on white for sidebar, favicon, notifications, and home-screen icons. The white backing keeps the black T legible against dark UI surfaces. Its palette follows the website's black, gold, and warm white direction. The default light GTD theme remains the initial screen; dark and light presets carry matching Don colors.
 
 Customer-facing copy, system emails, authenticator issuer names, and the default system sender name use **Don Transportation Mail**. A sender name explicitly configured in Settings → Admin → System Email takes precedence.
 
